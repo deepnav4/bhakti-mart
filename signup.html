@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bhakti mart india - Premium Refrigeration</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <link rel="stylesheet" type="text/css"
+        href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css" />
+
+</head>
+
+<body>
+    <header>
+        <div class="container ">
+            <div class="flex justify-between items-center">
+                <a href="index.html" class="nav-brand"><img src="img/logo.png"></a>
+                <!-- Toggle Button -->
+                <div class="menu-toggle" id="menuToggle" onclick="toggleMenu()">
+                    <img style="height: 32px;" src="toggle.svg">
+                </div>
+
+                <nav class="nav-links" id="navMenu">
+                    <a href="index.html" >Home</a>
+                    <a href="about.html">About</a>
+                    <a href="explore.html">Products</a>
+                     <a href="profile.html">My Account</a>
+                   
+                   <a class="btn btn-primary-1" href="login.html">Login</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <section class="container login-from-center" style="padding: 50px 0px; justify-content: center;">
+    <div class="login-container">
+        <h2 class="login-title">Sign Up</h2>
+
+        <form>
+
+            <div class="field-box">
+                <label class="field-label">First Name</label>
+                <input type="text" class="field-input" placeholder="Enter your first name" required>
+            </div>
+            <div class="field-box">
+                <label class="field-label">Last Name</label>
+                <input type="text" class="field-input" placeholder="Enter your last name" required>
+            </div>
+
+            <div class="field-box">
+                <label class="field-label">Email</label>
+                <input type="email" class="field-input" placeholder="Enter your email" required>
+            </div>
+
+            <div class="field-box">
+                <label class="field-label">Phone Number</label>
+                <input type="number" class="field-input" placeholder="Enter your phone number" required>
+            </div>
+
+            <div class="field-box">
+                <label class="field-label">Password</label>
+                <input type="password" id="passField1" class="field-input" placeholder="Create password" required>
+                <span class="toggle-pass pass1" onclick="togglePassword('passField1', '.pass1')">Show</span>
+            </div>
+
+            <div class="field-box">
+                <label class="field-label">Confirm Password</label>
+                <input type="password" id="passField2" class="field-input" placeholder="Confirm password" required>
+               <span class="toggle-pass pass2" onclick="togglePassword('passField2', '.pass2')">Show</span>
+            </div>
+
+            <button class="btn-login">Create Account</button>
+
+            <div class="sign-up">
+                <p>Already have an account? <a href="login.html">Login</a></p>
+            </div>
+        </form>
+    </div>
+</section>
+
+        
+    </section>
+<script>
+function togglePassword(id, btnClass) {
+    const pass = document.getElementById(id);
+    const btn = document.querySelector(btnClass);
+
+    if (pass.type === "password") {
+        pass.type = "text";
+        btn.textContent = "Hide";
+    } else {
+        pass.type = "password";
+        btn.textContent = "Show";
+    }
+}
+</script>
+
+
+
+    <script src="script.js"></script>
+
+
+</body>
+
+</html>

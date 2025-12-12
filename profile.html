@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bhakti mart india - Premium Refrigeration</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <link rel="stylesheet" type="text/css"
+        href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css" />
+
+</head>
+<style>
+
+
+  </style>
+
+<body>
+    <header>
+        <div class="container">
+            <div class="flex justify-between items-center">
+                <a href="index.html" class="nav-brand"><img src="img/logo.png"></a>
+                <!-- Toggle Button -->
+                <div class="menu-toggle" id="menuToggle" onclick="toggleMenu()">
+                    <img style="height: 32px;" src="toggle.svg">
+                </div>
+
+                <nav class="nav-links" id="navMenu">
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="explore.html">Products</a>
+                     <a href="profile.html" class="active">My Account</a>
+                   
+                   <a class="btn btn-primary-1" href="login.html">Login</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+<section class="container">
+    <div class="ui-root-container">
+
+      <!-- LEFT MENU -->
+     
+      <!-- MAIN CONTENT -->
+      <main class="main-panel-container">
+         <div class="profile-menu">
+          <button class="menu-tab-item menu-tab-active" onclick="switchProfileTab('profileContent', this)">
+            My Profile
+          </button>
+          <button class="menu-tab-item" onclick="switchProfileTab('generalContent', this)">
+            My Orders
+          </button>
+          <button class="menu-tab-item" onclick="switchProfileTab('passwordContent', this)">
+            Change Password
+          </button>
+        </div>
+
+        <!-- PROFILE TAB -->
+        <section id="profileContent" class="content-view-box content-view-active">
+        <div class="main-flex-1">
+        <div class="login-container">
+          <!-- PROFILE IMAGE -->
+          <div class="profile-image-wrapper">
+            <img id="profileImagePreview"
+                 src="https://img.freepik.com/free-photo/young-bearded-man-with-striped-shirt_273609-5677.jpg?t=st=1765006826~exp=1765010426~hmac=5adf38982cf0e66cd1a966a2f2cc5423d9c9ad26dff358e4f2feb1d884288a1c&w=1060"
+                 class="profile-image-circle"
+                 alt="profile image">
+
+            <p class="profile-image-change-btn" onclick="openImagePicker()">
+              Add photo
+            </p>
+
+            <input type="file"
+                   id="profileImageInput"
+                   class="hidden-file-input"
+                   accept="image/*"
+                   onchange="handleImagePreview(event)">
+          </div>
+
+          <!-- PROFILE FORM -->
+          <form class="profile-form-wrapper">
+
+            <div class="form-row-split">
+
+              <div class="input-block-wrapper">
+                <label class="label-first-name" for="inputFirstName">First Name</label>
+                <input  class="input-first-name"
+                        id="inputFirstName"
+                        type="text"
+                        placeholder="Enter first name">
+              </div>
+
+              <div class="input-block-wrapper">
+                <label class="label-last-name" for="inputLastName">Last Name</label>
+                <input  class="input-last-name"
+                        id="inputLastName"
+                        type="text"
+                        placeholder="Enter last name">
+              </div>
+
+            </div>
+
+            <div class="input-block-wrapper">
+              <label class="label-email-address" for="inputEmail">Email</label>
+              <input  class="input-email-address"
+                      id="inputEmail"
+                      type="email"
+                      placeholder="Enter email">
+            </div>
+
+            <div class="input-block-wrapper">
+              <label class="label-job-title" for="inputJobTitle">Phone Number</label>
+              <input  class="input-job-title"
+                      id="inputJobTitle"
+                      type="number"
+                      placeholder="Enter phone number">
+            </div>
+
+            <div class="form-button-group">
+
+
+              <button style="width:100%" type="submit" class="btn-save-action">
+                Save Changes
+              </button>
+
+            </div>
+
+          </form>
+          </div>
+        </div>
+        </section>
+
+        <!-- GENERAL TAB -->
+        <section id="generalContent" class="content-view-box">
+
+          <div class="order-page-wrapper">
+            <h1 style="font-size:22px;margin-bottom: 15px;">My Orders</h1>
+                <!-- Single Order Item -->
+                <div class="order-card-box status-delivered-green">
+
+                    <div class="order-image-wrap">
+                        <img src="https://m.media-amazon.com/images/I/6142qjbyAJL._AC_.jpg" class="order-thumb-pic">
+                    </div>
+
+                    <div class="order-info-wrap">
+                        <h3 class="order-title-text">Ganesh Ji</h3>
+                    <div class="order-id-section">
+                        <p><strong>Order ID:</strong> #ORD123456789</p>
+                        <p><strong>Shipping Address:</strong>Flat No. 202, Krishna Apartment</p>
+                      </div>
+                    </div>
+                    <div class="order-info-wrap">
+                        <p class="order-price-text">Price : ₹899</p>
+                    </div>
+
+                    <div class="order-status-wrap">
+                        <span class="order-status-badge delivered-green">Delivered</span>
+                    </div>
+
+                </div>
+
+                <div class="order-card-box status-delivered-yellow">
+
+                    <div class="order-image-wrap">
+                        <img src="https://m.media-amazon.com/images/I/51lX0PyzqFL._AC_.jpg" class="order-thumb-pic">
+                    </div>
+
+                     <div class="order-info-wrap">
+                        <h3 class="order-title-text">Krishna Ji</h3>
+                        <div class="order-id-section">
+                        <p><strong>Order ID:</strong> #ORD123456789</p>
+                        <p><strong>Shipping Address:</strong>Flat No. 202, Krishna Apartment</p>
+                      </div>
+                    </div>
+                    <div class="order-info-wrap">
+                        <p class="order-price-text">Price : ₹899</p>
+                    </div>
+
+                    <div class="order-status-wrap">
+                        <span class="order-status-badge delivered-yellow">  Shipped</span>
+                    </div>
+
+                </div>
+
+                <div class="order-card-box status-cancelled-red">
+
+                    <div class="order-image-wrap">
+                        <img src="https://m.media-amazon.com/images/I/71r2BGkUteL._SL1500_.jpg" class="order-thumb-pic">
+                    </div>
+
+                   
+                    <div class="order-info-wrap">
+                        <h3 class="order-title-text">Shiv Ji</h3>
+                        <div class="order-id-section">
+                        <p><strong>Order ID:</strong> #ORD123456789</p>
+                        <p><strong>Shipping Address:</strong>Flat No. 202, Krishna Apartment</p>
+                      </div>
+                    </div>
+                    <div class="order-info-wrap">
+                        <p class="order-price-text">Price : ₹899</p>
+                    </div>
+
+                    <div class="order-status-wrap">
+                        <span class="order-status-badge cancelled-red">Canceled</span>
+                    </div>
+
+                </div>
+
+
+                <div class="order-card-box status-cancelled-red">
+
+                    <div class="order-image-wrap">
+                        <img src="https://m.media-amazon.com/images/I/81Yr3nZQJrL.jpg" class="order-thumb-pic">
+                    </div>
+
+                      <div class="order-info-wrap">
+                        <h3 class="order-title-text">Hanuman Ji</h3>
+                        <div class="order-id-section">
+                        <p><strong>Order ID:</strong> #ORD123456789</p>
+                        <p><strong>Shipping Address:</strong>Flat No. 202, Krishna Apartment</p>
+                      </div>
+                    </div>
+                    <div class="order-info-wrap">
+                        <p class="order-price-text">Price : ₹899</p>
+                    </div>
+
+                    <div class="order-status-wrap">
+                        <span class="order-status-badge cancelled-red">Canceled</span>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- PASSWORD TAB -->
+        <section id="passwordContent" class="content-view-box" style="max-width: 600px;margin: auto;">
+            <div class="login-container" >
+            <h2 class="login-title">Change Password</h2>
+
+            <form>
+              <div class="field-box">
+                    <label class="field-label">Old Password</label>
+                    <div class="password-wrapper">
+                        <input type="password" id="oldPassField" class="field-input" placeholder="Enter old password">
+                        <span class="toggle-pass" onclick="togglePassword('oldPassField', this)">Show</span>
+                    </div>
+                </div>
+
+                <div class="field-box">
+                    <label class="field-label">New Password</label>
+                    <div class="password-wrapper">
+                        <input type="password" id="newPassField" class="field-input" placeholder="Enter new password">
+                        <span class="toggle-pass" onclick="togglePassword('newPassField', this)">Show</span>
+                    </div>
+                </div>
+
+                <div class="field-box">
+                    <label class="field-label">Confirm Password</label>
+                    <div class="password-wrapper">
+                        <input type="password" id="confirmPassField" class="field-input" placeholder="Confirm password">
+                        <span class="toggle-pass" onclick="togglePassword('confirmPassField', this)">Show</span>
+                    </div>
+                </div>
+            <button class="btn-login">Update Password</button>
+            </form>
+        </div>
+        </section>
+
+        
+
+      </main>
+    </div>
+
+</section>
+
+   
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h2>Bhakti mart india</h2>
+                    <p>Crafting divine idols with purity, devotion, and tradition.</p>
+                    <div class="social-links">
+                        <a href="#">IG</a>
+                        <a href="#">TW</a>
+                        <a href="#">LI</a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="explore.html">Product</a></li>
+                         <li><a href="profile.html">My Account</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms of Service</a></li>
+                       
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Newsletter</h4>
+                    <p style="color: var(--footer-text-light); margin-bottom: 20px; font-size: 0.9rem;">Join our list
+                        for exclusive releases.</p>
+                    <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed!');">
+                        <input type="email" placeholder="Email Address" class="newsletter-input">
+                        <button type="submit" class="newsletter-btn">→</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 Bhakti mart india Inc. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="script.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+
+   <script>
+function togglePassword(fieldId, el) {
+    const pass = document.getElementById(fieldId);
+
+    if (pass.type === "password") {
+        pass.type = "text";
+        el.textContent = "Hide";
+    } else {
+        pass.type = "password";
+        el.textContent = "Show";
+    }
+}
+</script>
+
+</body>
+
+</html>

@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bhakti mart india - Premium Refrigeration</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <link rel="stylesheet" type="text/css"
+        href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css" />
+
+</head>
+<style>
+
+
+  </style>
+
+<body>
+    <header>
+        <div class="container">
+            <div class="flex justify-between items-center">
+                <a href="index.html" class="nav-brand"><img src="img/logo.png"></a>
+                <!-- Toggle Button -->
+                <div class="menu-toggle" id="menuToggle" onclick="toggleMenu()">
+                    <img style="height: 32px;" src="toggle.svg">
+                </div>
+
+                <nav class="nav-links" id="navMenu">
+                    <a href="index.html" class="active">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="explore.html">Products</a>
+                    <a href="profile.html">My Account</a>
+                   <a class="btn btn-primary-1" href="login.html">Login</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+     <section class="hero-slider">
+
+    <!-- Slide 1 -->
+    <div class="hero-slide" style="background-image: url('img/11.jpg');">
+        <div class="hero-center">
+            <h1>Divine Strength of Maruti.</h1>
+            <p>Explore beautifully crafted Hanuman Ji murtis for your home temple.</p>
+            <a href="explore.html" class="btn btn-primary">Explore Now</a>
+        </div>
+    </div>
+
+    <!-- Slide 2 -->
+    <div class="hero-slide" style="background-image: url('img/12.jpg');">
+        <div class="hero-center">
+            <h1>Bless Your Home with Positivity.</h1>
+            <p>Handcrafted murtis inspired by devotion and purity.</p>
+            <a href="explore.html" class="btn btn-primary">Shop Collection</a>
+        </div>
+    </div>
+
+    <!-- Slide 3 -->
+    <div class="hero-slide" style="background-image: url('img/13.jpg');">
+        <div class="hero-center">
+            <h1>Maruti Bhakti Starts Here.</h1>
+            <p>Premium idols made with precision, devotion & traditional art.</p>
+            <a href="explore.html" class="btn btn-primary">View More</a>
+        </div>
+    </div>
+
+</section>
+
+
+
+    <section class="container" style="padding: 60px 0px 0px 0px;">
+        <div class="flex justify-between items-center" style="margin-bottom: 30px;">
+            <h2>Category Products</h2>
+            <a href="explore.html" class="btn btn-outline">View All</a>
+        </div>
+        <div id="featured-products" class="products-grid">
+            <!-- Products rendered via JS -->
+        </div>
+    </section>
+
+
+
+    <section class="reviews-section-1">
+        <div class="container">
+            <h2 style="text-align: center; margin-bottom: 60px;">Contact us</h2>
+            <section class="contact-container">
+                <div class="contact-box">
+                    <div class="contact-image"></div>
+
+                    <div class="contact-form">
+                        <label>Full Name</label>
+                        <input type="text" placeholder="Enter your name">
+
+                        <label>Email Address</label>
+                        <input type="email" placeholder="Enter your email">
+
+                        <label>Phone Number</label>
+                        <input type="tel" placeholder="Enter your phone number">
+
+                        <label>Your Message</label>
+                        <textarea rows="4" placeholder="Write your message..."></textarea>
+
+                        <button>Send Message</button>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </section>
+    <section class="reviews-section">
+        <div class="container">
+            <h2 style="text-align: center; margin-bottom: 60px;">Frequently Asked Questions</h2>
+            <div class="faq-section">
+                <div class="faq-container">
+
+                    <div class="faq-item active">
+                        <button class="faq-question">How do I add a product to my cart?</button>
+                        <div class="faq-answer">
+                            <p>Ice Machines and Back Bar Refrigerators are widely used in restaurants, bars, cafes,
+                                hSimply select the desired Ice Machine or Back Bar Refrigerator and click the “Add to
+                                Cart” button. The product will be
+                                instantly added to your shopping cart, and you can continue shopping or proceed to
+                                checkout.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question">Can I add multiple products to my cart at once?</button>
+                        <div class="faq-answer">
+                            <p>Yes, you can add multiple different products or multiple quantities of the same product
+                                to your cart without any
+                                limitations.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question">How can I view the items in my cart?</button>
+                        <div class="faq-answer">
+                            <p>Click on the cart icon located at the top right corner of the website to view all
+                                products added to your cart along with
+                                their prices and quantities.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question">Can I update or remove items from my cart?</button>
+                        <div class="faq-answer">
+                            <p>Yes, you can easily increase, decrease, or remove any product directly from the cart
+                                before placing your order</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">Do I need an account to add products to my cart?</button>
+                        <div class="faq-answer">
+                            <p>No, you can add products to your cart without creating an account. However, an account is
+                                recommended for faster
+                                checkout and order tracking.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">Is my cart saved if I leave the website?</button>
+                        <div class="faq-answer">
+                            <p>Your cart items may remain saved temporarily if you return using the same browser.
+                                However, we recommend completing your
+                                order in the same session to avoid losing products.</p>
+                        </div>
+                    </div>
+
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h2>Bhakti mart india</h2>
+                    <p>Crafting divine idols with purity, devotion, and tradition.</p>
+                    <div class="social-links">
+                        <a href="#">IG</a>
+                        <a href="#">TW</a>
+                        <a href="#">LI</a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="explore.html">Product</a></li>
+                         <li><a href="profile.html">My Account</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms of Service</a></li>
+                       
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Newsletter</h4>
+                    <p style="color: var(--footer-text-light); margin-bottom: 20px; font-size: 0.9rem;">Join our list
+                        for exclusive releases.</p>
+                    <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed!');">
+                        <input type="email" placeholder="Email Address" class="newsletter-input">
+                        <button type="submit" class="newsletter-btn">→</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 Bhakti mart india Inc. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <div id="addressModal" class="address-modal">
+  <div class="address-modal-box">
+
+    <!-- Header -->
+    <div class="address-modal-header">
+      <h2>Shipping Address Details</h2>
+      <span class="close-modal" onclick="closeAddressModal()">×</span>
+    </div>
+
+    <!-- Form -->
+    <form class="address-form">
+      <div class="form-group">
+        <label>Full Name</label>
+        <input type="text" placeholder="Enter your full name" required>
+      </div>
+
+      <div class="form-group">
+        <label>Mobile Number</label>
+        <input type="tel" placeholder="Enter your mobile number" required>
+      </div>
+
+      <div class="form-group">
+        <label>City</label>
+        <input type="text" placeholder="Enter your city" required>
+      </div>
+
+      <div class="form-group">
+        <label>State</label>
+        <input type="text" placeholder="Enter your state" required>
+      </div>
+
+      <div class="form-group">
+        <label>Pincode</label>
+        <input type="text" placeholder="Enter pincode" required>
+      </div>
+
+      <div class="form-group">
+        <label>Shipping Address</label>
+        <textarea placeholder="Enter complete delivery address" required></textarea>
+      </div>
+
+      <button type="submit" class="save-address-btn">Save Address</button>
+    </form>
+  </div>
+</div>
+    
+    <script src="script.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+
+    <script>
+        $('.hero-slider').slick({
+            dots: true,
+            arrows: false,
+            infinite: true,
+            autoplay: true,
+            autoplaySpeed: 3000,
+            pauseOnHover: false,
+            swipe: true,
+            speed: 1000,
+            fade: true,
+            cssEase: 'ease-in-out'
+        });
+    </script>
+
+    <script>
+        const faqItems = document.querySelectorAll(".faq-item");
+        if (faqItems.length > 0) {
+            const firstAnswer = faqItems[0].querySelector(".faq-answer");
+            faqItems[0].classList.add("active");
+            firstAnswer.style.maxHeight = firstAnswer.scrollHeight + "px";
+        }
+
+        faqItems.forEach(item => {
+            const question = item.querySelector(".faq-question");
+
+            question.addEventListener("click", () => {
+
+                faqItems.forEach(otherItem => {
+                    if (otherItem !== item) {
+                        otherItem.classList.remove("active");
+                        otherItem.querySelector(".faq-answer").style.maxHeight = null;
+                    }
+                });
+
+                item.classList.toggle("active");
+                const answer = item.querySelector(".faq-answer");
+
+                if (item.classList.contains("active")) {
+                    answer.style.maxHeight = answer.scrollHeight + "px";
+                } else {
+                    answer.style.maxHeight = null;
+                }
+            });
+        });
+    </script>
+
+
+
+</body>
+
+</html>

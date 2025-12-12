@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bhakti mart india - Premium Refrigeration</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <link rel="stylesheet" type="text/css"
+        href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css" />
+
+</head>
+
+<body>
+    <header>
+        <div class="container ">
+            <div class="flex justify-between items-center">
+                <a href="index.html" class="nav-brand"><img src="img/logo.png"></a>
+                <!-- Toggle Button -->
+                <div class="menu-toggle" id="menuToggle" onclick="toggleMenu()">
+                    <img style="height: 32px;" src="toggle.svg">
+                </div>
+
+                <nav class="nav-links" id="navMenu">
+                    <a href="index.html" class="active">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="explore.html">Products</a>
+                     <a href="profile.html">My Account</a>
+                   
+                    <a class="btn btn-primary-1" href="login.html">Login</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <section class="container login-from-center" style="padding: 150px 0px; justify-content: center;">
+        <div class="login-container">
+            <h2 class="login-title">Forget Password</h2>
+
+            <form>
+                <div class="field-box">
+                    <label class="field-label">Email</label>
+                    <input type="email" class="field-input" placeholder="Enter your email" required>
+                </div>
+
+                <button class="btn-login">Reset Password</button>
+                 <a href="login.html" class="forgot-text-1">← Back to Login</a>
+            </form>
+        </div>
+
+        
+    </section>
+<script>
+function togglePassword() {
+    const pass = document.getElementById("passField");
+    const btn = document.querySelector(".toggle-pass");
+
+    if(pass.type === "password"){
+        pass.type = "text";
+        btn.textContent = "Hide";
+    }else{
+        pass.type = "password";
+        btn.textContent = "Show";
+    }
+}
+</script>
+
+
+    <script src="script.js"></script>
+
+
+</body>
+
+</html>
